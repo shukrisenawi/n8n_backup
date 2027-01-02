@@ -73,17 +73,17 @@
       "parameters": {
         "documentId": {
           "__rl": true,
-          "value": "19m4ZxVhM6MfFsYeKyBh4OmY3421L2vir2n2Ib4I2Pv4",
+          "value": "1c_ghaRKLacWjLG-PXxZjgUhh_KhGh-_p4OqzKoggTTs",
           "mode": "list",
-          "cachedResultName": "Waktu Solat - 2026",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/19m4ZxVhM6MfFsYeKyBh4OmY3421L2vir2n2Ib4I2Pv4/edit?usp=drivesdk"
+          "cachedResultName": "Waktu Solat - 2027",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1c_ghaRKLacWjLG-PXxZjgUhh_KhGh-_p4OqzKoggTTs/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/19m4ZxVhM6MfFsYeKyBh4OmY3421L2vir2n2Ib4I2Pv4/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1c_ghaRKLacWjLG-PXxZjgUhh_KhGh-_p4OqzKoggTTs/edit#gid=0"
         },
         "options": {}
       },
@@ -264,7 +264,8 @@
     "name": "n8n_backup"
   },
   "settings": {
-    "executionOrder": "v1"
+    "executionOrder": "v1",
+    "binaryMode": "separate"
   },
   "shared": [
     {
@@ -278,6 +279,6 @@
   "staticData": null,
   "tags": [],
   "triggerCount": 0,
-  "updatedAt": "2026-01-03T11:05:47.366Z",
-  "versionId": "7e941dcf-aea5-45a3-8558-cdae88d8f14d"
+  "updatedAt": "2027-01-01T13:18:58.240Z",
+  "versionId": "70d4982f-f458-4ae6-aa91-a37dfc1d580a"
 }
